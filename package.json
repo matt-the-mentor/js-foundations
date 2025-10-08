@@ -1,0 +1,16 @@
+{
+  "name": "js-fundamentals-assessment",
+  "version": "1.0.0",
+  "description": "JavaScript fundamentals coding assessment",
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "vitest": "^3.2.4"
+  }
+}
