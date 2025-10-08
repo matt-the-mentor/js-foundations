@@ -30,7 +30,7 @@ Each problem is in its own folder with a README containing the problem descripti
 1. Implement your solutions in each problem's `solution.js` file
 2. Commit and push your changes as you work
 3. Optionally, you can run the test suite for a given problem as you work with something
-   like `npm test -- problem-01`
+   like `npm test -- 01-longest-streak`
 
 ## Submission
 
